@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400;500&family=Caveat:wght@500;600&family=Marck+Script&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400;500&family=Marck+Script&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#FDF8F3;--ink:#2E2B26;--muted:#6B6258;--accent:#B77E5C;--soft:#F1E0D1;--paper:#fff;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
@@ -23,7 +23,7 @@ section{max-width:560px;margin:0 auto;padding:4.5rem 1.5rem}
 /* envelope */
 #cover{position:fixed;inset:0;z-index:20;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.6rem;transition:opacity .9s,visibility .9s}
 #cover.gone{opacity:0;visibility:hidden}
-#cover .names{font:600 3.2rem/1.05 "Caveat",cursive}
+#cover .names{font:400 2.6rem/1.1 "Cormorant Garamond",serif}
 .env{position:relative;width:min(280px,70vw);aspect-ratio:3/2;background:var(--soft);box-shadow:0 14px 30px rgba(0,0,0,.18);cursor:pointer;border:0;padding:0}
 .env::before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,transparent 49.5%,rgba(0,0,0,.07) 50%) left/50% 100% no-repeat,linear-gradient(225deg,transparent 49.5%,rgba(0,0,0,.07) 50%) right/50% 100% no-repeat}
 .flap{position:absolute;left:0;top:0;width:100%;height:62%;background:var(--accent);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s ease}
@@ -34,7 +34,7 @@ section{max-width:560px;margin:0 auto;padding:4.5rem 1.5rem}
 .btn:focus-visible,.env:focus-visible,.heart:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
 /* hero */
 .hero{padding-top:5rem}
-.hero .n{font:600 clamp(3.8rem,18vw,6rem)/1 "Caveat",cursive;margin:0}
+.hero .n{font:400 clamp(3.4rem,17vw,5.2rem)/1.05 "Cormorant Garamond",serif;margin:0}
 .hero .and{font-size:2.2rem;margin:.1rem 0}
 .hero p{margin:1.4rem 0 0}
 .date{letter-spacing:.3em;font-size:.95rem;margin-top:1.4rem}
